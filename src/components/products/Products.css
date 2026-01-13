@@ -1,0 +1,64 @@
+.products .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.products .box-container .box{
+    text-align: center;
+    border: var(--border);
+    padding: 2rem;
+
+}
+
+/* .products .box-container .box .icons{
+    height: 5rem;
+    width: 5rem;
+    background-color: red;
+} */
+
+.products .box-container .box .icons .ico{
+    height: 50rem;
+    width: 50rem;
+    line-height: 5rem;
+    font-size: 2rem;
+    border: var(--border);
+    padding-top: 0.75rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    color: #fff;
+    margin: 0.3rem;
+}
+
+.products .box-container .box .icons .ico:hover{
+    background: var(--main-color);
+    color: black;
+}
+
+/* .products .box-container .box .icons .ico:hover{
+    background: var(--main-color);
+} */
+
+.products .box-container .box .image{
+    padding: 2.5rem 0;
+}
+
+.products .box-container .box .image img{
+    height: 25rem;
+}
+
+.products .box-container .box .content h3{
+       color: #fff;
+       font-size: 2.5rem;
+       
+}
+
+.products .box-container .box .content .stars{
+       padding: 1.5rem;
+
+}
+.products .box-container .box .content .stars .star{
+       font-size: 1.7rem;
+       color: var(--main-color);
+
+}
