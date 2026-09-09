@@ -32,7 +32,7 @@ const Footer = () => {
             </div>
 
             <div className='credit'>
-                created by <span>Abdul Wasay</span> | all rights reserved
+                created by <span>Roxel Studio</span> | all rights reserved
             </div>
         </section>
     </div>
